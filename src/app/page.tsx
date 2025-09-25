@@ -1,32 +1,41 @@
-export default function Home() {
+"use client";
+import Image from "next/image";
+import React from "react";
+
+const Home = () => {
   return (
-    <section className="flex items-center justify-center min-h-[80vh] p-6">
-      <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl">
-        {/* Left Side Image */}
-        <div className="flex justify-center">
-          <img
+    <main className="flex flex-col min-h-screen">
+      {/* Top Line Navbar Style */}
+      <header className="flex items-center justify-between px-8 py-4 shadow bg-white">
+        {/* Left side pic */}
+        <div className="flex items-center space-x-3">
+          <Image
             src="/profile.jpg"
-            alt="Khadija Asif"
-            className="w-72 h-72 object-cover rounded-full shadow-xl border-4 border-indigo-100"
+            alt="Profile"
+            width={50}
+            height={50}
+            className="rounded-full"
           />
         </div>
 
-        {/* Right Side Content */}
-        <div className="text-center md:text-left">
-          <h1 className="text-5xl font-extrabold text-indigo-700 mb-4">
-           khadija Asif 🧕
-          </h1>
-          <p className="text-lg text-gray-700 leading-relaxed">
-            Hello! 👋 I’m <span className="font-semibold">Khadija Asif</span>, a
-            passionate learner and who loves building modern web
-            applications with <strong>Next.js</strong> and{" "}
-            <strong>TailwindCSS</strong>.  
-            <br />
-            I enjoy creating beautiful, responsive, and user-friendly websites
-            that make an impact.
-          </p>
-        </div>
+        {/* Center name */}
+        <h1 className="text-2xl font-bold text-gray-800 text-center flex-grow">
+          Khadija Asif
+        </h1>
+      </header>
+
+      {/* Intro Paragraph */}
+      <div className="flex-grow flex items-start justify-center px-6 text-center mt-8">
+        <p className="max-w-2xl text-gray-600 text-lg">
+          Hello! I’m Khadija Asif, a passionate web developer with a focus on
+          building clean, modern, and responsive applications. I enjoy turning
+          ideas into reality through code, and I’m constantly learning new
+          technologies to enhance my skills. This portfolio is a glimpse of my
+          journey in the world of web development.
+        </p>
       </div>
-    </section>
+    </main>
   );
-}
+};
+
+export default Home;
